@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="Lowkey Browser">
+  <category name="Extensions">
+    <reapack name="LowkeyBrowser.ext" type="extension" desc="Lowkey Browser: sample and plug-in browser">
+      <metadata>
+        <description><![CDATA[{\rtf1\ansi\deff0{\fonttbl{\f0 \fswiss Helvetica;}}
+{\pard \ql \f0 \sa180 Samples and plug-ins in one search. Finds the key, BPM and instrument of your samples, locks them to your project's key and tempo, and finds similar sounds.\par}
+{\pard \ql \f0 \sa180 After installing, restart REAPER and open Extensions > Lowkey Browser.\par}
+}]]></description>
+        <link rel="website">https://github.com/HunterSteele-png/lowkey-browser</link>
+        <link rel="donation" href="https://gumroad.com/l/utalu">Buy a license</link>
+      </metadata>
+      <version name="1.5.0" author="Beautiful Mind Motion" time="2026-12-23T13:40:06Z">
+        <changelog><![CDATA[First public release.]]></changelog>
+        <source platform="win64" file="reaper_lowkey_browser.dll" hash="12200be2fafacac01e2bb44280516cb6a21a775c8123397d9c4bde2c677076498571">https://github.com/HunterSteele-png/lowkey-browser/raw/main/1.5.0/reaper_lowkey_browser.dll</source>
+        <source platform="darwin64" file="reaper_lowkey_browser.dylib" hash="122051a77738af10928f54e139608bf48111e009175095671ae08c3012f4355e9815">https://github.com/HunterSteele-png/lowkey-browser/raw/main/1.5.0/reaper_lowkey_browser.dylib</source>
+        <source platform="darwin-arm64" file="reaper_lowkey_browser.dylib" hash="122051a77738af10928f54e139608bf48111e009175095671ae08c3012f4355e9815">https://github.com/HunterSteele-png/lowkey-browser/raw/main/1.5.0/reaper_lowkey_browser.dylib</source>
+      </version>
+    </reapack>
+  </category>
+</index>
